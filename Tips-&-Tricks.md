@@ -1,5 +1,5 @@
 # Early game survival
 Since maximum amount of hearts depends on amount of Experience you should gather EXP from different sources: mining coal, smelting or killing mobs:
-- go digging for coal to earn exp
-- hunt simple mobs like zombies
-- do quests
+- gather logs, some food, leather. Find a spot for base and dig yourself underground. (You should go caving at nights to avoid dangers at surface) - Get coal, make torches. Continue to get coal as this is a good source of EXP and will increase your maximum hearts. - Gather iron, craft iron armor with saved leather. When you have enough hearts and full iron set you can explore dungeons easier. 
+- quests is a very good source of EXP early on
+- passive skill tree will also help you get stronger
