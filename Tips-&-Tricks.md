@@ -7,4 +7,4 @@ Since maximum amount of hearts depends on amount of Experience you should gather
 - passive skill tree will also help you get stronger
 - copper coin rewards are best for early game survival as it contains needed materials, food and healing items
 - diamonds is best to mine at -57
-- vein miner
+- vein miner and tree chopper are available as an enchantments
