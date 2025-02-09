@@ -5,6 +5,6 @@ Since maximum amount of hearts depends on amount of Experience you should gather
 - you will need Fabrics for crafting bed, armor and backpacks. You can get it from Zombies, find it as loot or buy for a copper coin from a 'Coin Shop Quest Chapter'.
 - quests is a very good source of EXP early on
 - passive skill tree will also help you get stronger
-- copper coin rewards are best for early game survival
+- copper coin rewards are best for early game survival as it contains needed materials, food and healing items
 - diamonds is best to mine at -57
 - vein miner
