@@ -21,8 +21,8 @@ Welcome to the RAD2-1.20.1 wiki!
 - RAD 2: Main feature is [Project MMO](https://www.curseforge.com/minecraft/mc-mods/project-mmo). Also offers a more curated adventure and exploration style, making it more engaging for players who enjoy discovering new content.
 - RAD 3: Monster scaling difficulty mechanic is based on [L2 Hostility](https://www.curseforge.com/minecraft/mc-mods/l2hostility) mod. Dimensional exploration is now needed for progressing further and unlock new recipes. Very strong items are now locked behind bosses
 5. Stability and Performance:
-- RAD 1: May experience more bugs and performance issues due to the older Minecraft version.
-- RAD 2: Generally more stable and optimized for better performance.
+- RAD 1: _Sometimes_ may experience small bugs and performance issues due to the older Minecraft version.
+- RAD 2, RAD 3: Generally more stable and optimized for better performance.
 
-In summary, Roguelike Adventures and Dungeons 2 is a more advanced and feature-rich modpack compared to its predecessor, making it a great choice for players looking for a deeper and more varied Minecraft experience! 🎮
+In summary, Roguelike Adventures and Dungeons 3 is a more advanced and feature-rich modpack compared to its predecessor, making it a great choice for players looking for a deeper and more varied Minecraft experience! 🎮
 
