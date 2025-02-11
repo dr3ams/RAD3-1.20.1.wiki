@@ -7,7 +7,9 @@ The idea is to provide complex and balanced RPG experience with
 - custom mechanics, tweaks and guides, 
 - challenging but rewarding environment,
 
-while also re-thinking and extending core mechanics of the original Minecraft to provide a new look at old things. And also to continue the legacy of RAD 1 and RAD 2 modpacks. 
+while also re-thinking and extending core mechanics of the original Minecraft to provide a new look at old things.
+
+_And also to continue the legacy of RAD 1 and RAD 2 modpacks._
 
 This was not designed as kitchen-sink modpack. Subtle sort of progression and guidance is present but sense of sandbox is maintained.
 
