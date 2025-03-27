@@ -85,7 +85,6 @@ Additionally, this approach promotes a more balanced gameplay experience, ensuri
 	- overhauled mining experience (Spelunkery mod)
 	- overhauled terrain generation with mountain ranges, underground rivers, oceanside cliffs, dunes, deeper oceans and smoother surface in general
 	- 51 new overworld and 4 cave biomes
-	- create and develop your own town with Minecolonies
 	- underground dungeons
 	- surface structures (Castles, ruins, towers, forts)
 	- capture your base and take it with you with Capsules
