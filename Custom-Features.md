@@ -5,7 +5,7 @@
 # Exploration Overhaul
 # Coin Vault
 # Roguelite Ring
-**The Loop**
+## **The Loop**
 - If a player dies with **Roguelite Ring** in a Curio slot, the ring is consumed (all equipped copies are destroyed).
 
 - The player's main inventory is cleared.
