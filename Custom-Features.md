@@ -39,8 +39,7 @@ Your Rank determines the quality of the randomized kit you receive upon shatteri
 | **Wanderer** | 0 |
 
 ---
-# Milestones (gamestages)
-## 📍 Progression Milestones
+# 📍 Milestones (gamestages)
 Milestones are "Stages" bound to the player. Once unlocked, they contribute to your total point pool (in Roguelite Ring) permanently.
 
 ### 🌍 Dimension Discovery
