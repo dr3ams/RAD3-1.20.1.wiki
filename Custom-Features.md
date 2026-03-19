@@ -116,6 +116,8 @@ The integration of map-based progression has been expanded across various NPCs a
 
 - **Quills**: Unknown Map Scrolls are exchanged in the Pathfinder Quest Chapter for the specific Quill of your choice.
 # Coin Vault
+<img width="1165" height="733" alt="image" src="https://github.com/user-attachments/assets/e9f90425-89cd-4672-a7c8-acbf4915b8cc" />
+
 # Roguelite Ring
 _(the Ring item is not finished yet)_
 ## **The Loop**
