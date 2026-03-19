@@ -1,5 +1,5 @@
 # Spawner Extraction
-<img width="900" height="250" alt="image" src="https://github.com/user-attachments/assets/f0fe9bfd-ccd6-4cf6-ad9a-25bba29ab07d" />
+<img width="600" height="250" alt="image" src="https://github.com/user-attachments/assets/f0fe9bfd-ccd6-4cf6-ad9a-25bba29ab07d" />
 
 The **Echo Extractor** is a high-tier mystical utility designed to siphon residual temporal energy from resonant blocks (Spawners). It serves as the primary gateway to the **Sealed Tome** loot system, allowing players to exchange world-bound assets for themed rewards.
 
