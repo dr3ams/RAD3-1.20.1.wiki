@@ -1,4 +1,6 @@
 # Spawner Extraction
+<img width="1263" height="617" alt="image" src="https://github.com/user-attachments/assets/f0fe9bfd-ccd6-4cf6-ad9a-25bba29ab07d" />
+
 The **Echo Extractor** is a high-tier mystical utility designed to siphon residual temporal energy from resonant blocks (Spawners). It serves as the primary gateway to the **Sealed Tome** loot system, allowing players to exchange world-bound assets for themed rewards.
 
 📜 **Expertise & Progression**
@@ -21,7 +23,27 @@ Successful extractions yield **Sealed Tomes**. There are over 30 unique themes (
 
 - Loot Scaling: Higher tiers increase the quantity and rarity of items found within the tomes, including a 1% "Jackpot" chance at Tier 50+
 
+💎 **Loot Quality Scaling**
+Higher Expertise tiers modify the Sealed Tome opening logic:
+
+- Tier 1+: Unlocks Uncommon loot rolls within themed pools.
+
+- Tier 3+: Unlocks Rare loot rolls and triggers the Afterglow particle effect.
+
+- Tier 50+: Grants a 1% Jackpot chance for a Nether Star (Chronal Singularity).
+
+- Quantity Bonus: Item counts scale based on bonusTier / 25, increasing bulk rewards as you approach Grandmaster status.
+
+⚠️ P**ermanent Instability**
+- Regardless of Expertise level, a Fixed 5% Failure Chance remains.
+
+- 30% of this failure is Critical, resulting in the total destruction of the resonant block (e.g., a Spawner becomes Obsidian).
+
+- This ensures that extraction remains a calculated risk even for experts.
+
 # Item Recycling
+<img width="1255" height="657" alt="image" src="https://github.com/user-attachments/assets/52a9a1dd-4517-4a47-a9a5-cc1c2abc58b2" />
+
 The Matter Recycler is a high-tier utility device designed to deconstruct bulk materials into raw experience and rare residue. Unlike standard machines, the Recycler uses a Granular Simulation engine—calculating the success and failure of every single item in a stack individually.
 
 🛠 How It Works
@@ -70,8 +92,11 @@ The **Recycling Journal** acts as your career tracker. Right-click with the jour
 A comprehensive overhaul to world navigation and exploration mechanics, centered around the new Pathfinder Quest Chapter. Players can now utilize specialized quills and map fragments to locate specific biomes and structures through a tiered exchange system.
 
 🏆 **World Exploration & Trading**
+<img width="1916" height="800" alt="image" src="https://github.com/user-attachments/assets/538b3208-bbf9-44bf-948b-9192d75a1864" />
 
 The reward system now features specialized items designed to reduce the RNG of blind exploration. These are accessible via the Pathfinder quest chapter through the exchange of Unknown Map Scrolls.
+
+<img width="1959" height="800" alt="image" src="https://github.com/user-attachments/assets/a65abd73-ae82-4c6a-8e53-9165d077f574" />
 
 The integration of map-based progression has been expanded across various NPCs and world generation:
 
