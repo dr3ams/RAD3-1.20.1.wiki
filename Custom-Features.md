@@ -1,4 +1,26 @@
 # Spawner Extraction
+The **Echo Extractor** is a high-tier mystical utility designed to siphon residual temporal energy from resonant blocks (Spawners). It serves as the primary gateway to the **Sealed Tome** loot system, allowing players to exchange world-bound assets for themed rewards.
+
+📜 **Expertise & Progression**
+The device tracks the user's proficiency through Extraction Expertise, which directly influences the success and quality of the ritual.
+
+- Expertise Level: Increases by +1.0 for every successful extraction.
+
+- Extraction Tiers: Every 10 Expertise points unlock a new tier, improving loot quality.
+
+- Backfire Risk: Starts at 30%. As Expertise grows, the risk drops toward a minimum of 5%.
+
+- Backfire Consequence: Failure can summon Temporal Remnants (Vexes) or cause blindness and physical recoil.
+
+- Critical Failure: A permanent 5% instability chance exists regardless of level, which may result in the target block being destroyed and replaced with Obsidian or Basalt.
+
+📚 **Themed Discoveries**
+Successful extractions yield **Sealed Tomes**. There are over 30 unique themes (e.g., Eldritch, Volcanic, Celestial, Void) that can be discovered.
+
+- Discovery Tracking: Unlocked themes are permanently recorded in the Chronicle of Echoes.
+
+- Loot Scaling: Higher tiers increase the quantity and rarity of items found within the tomes, including a 1% "Jackpot" chance at Tier 50+
+
 # Item Recycling
 The Matter Recycler is a high-tier utility device designed to deconstruct bulk materials into raw experience and rare residue. Unlike standard machines, the Recycler uses a Granular Simulation engine—calculating the success and failure of every single item in a stack individually.
 
@@ -70,6 +92,7 @@ The integration of map-based progression has been expanded across various NPCs a
 - **Quills**: Unknown Map Scrolls are exchanged in the Pathfinder Quest Chapter for the specific Quill of your choice.
 # Coin Vault
 # Roguelite Ring
+_(the Ring item is not finished yet)_
 ## **The Loop**
 - If a player dies with **Roguelite Ring** in a Curio slot, the ring is consumed (all equipped copies are destroyed).
 
