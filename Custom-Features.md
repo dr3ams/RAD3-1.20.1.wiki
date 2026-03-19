@@ -42,7 +42,7 @@ Higher Expertise tiers modify the Sealed Tome opening logic:
 - This ensures that extraction remains a calculated risk even for experts.
 
 # Item Recycling
-<img width="1255" height="657" alt="image" src="https://github.com/user-attachments/assets/52a9a1dd-4517-4a47-a9a5-cc1c2abc58b2" />
+<img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/52a9a1dd-4517-4a47-a9a5-cc1c2abc58b2" />
 
 The Matter Recycler is a high-tier utility device designed to deconstruct bulk materials into raw experience and rare residue. Unlike standard machines, the Recycler uses a Granular Simulation engine—calculating the success and failure of every single item in a stack individually.
 
@@ -92,7 +92,7 @@ The **Recycling Journal** acts as your career tracker. Right-click with the jour
 A comprehensive overhaul to world navigation and exploration mechanics, centered around the new Pathfinder Quest Chapter. Players can now utilize specialized quills and map fragments to locate specific biomes and structures through a tiered exchange system.
 
 🏆 **World Exploration & Trading**
-<img width="1916" height="800" alt="image" src="https://github.com/user-attachments/assets/538b3208-bbf9-44bf-948b-9192d75a1864" />
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/538b3208-bbf9-44bf-948b-9192d75a1864" />
 
 The reward system now features specialized items designed to reduce the RNG of blind exploration. These are accessible via the Pathfinder quest chapter through the exchange of Unknown Map Scrolls.
 
