@@ -45,6 +45,29 @@ The **Recycling Journal** acts as your career tracker. Right-click with the jour
 # Mailbox
 # Interactive Items
 # Exploration Overhaul
+A comprehensive overhaul to world navigation and exploration mechanics, centered around the new Pathfinder Quest Chapter. Players can now utilize specialized quills and map fragments to locate specific biomes and structures through a tiered exchange system.
+
+🏆 **World Exploration & Trading**
+
+The reward system now features specialized items designed to reduce the RNG of blind exploration. These are accessible via the Pathfinder quest chapter through the exchange of Unknown Map Scrolls.
+
+The integration of map-based progression has been expanded across various NPCs and world generation:
+
+- New Wilds Structure: A dedicated outpost featuring Cartographer and Librarian villagers can now be discovered in the wilderness.
+
+- Cartographer Buffs: Villagers now offer a significantly wider variety of structure and biome maps.
+
+- **Goblin Trader** specialty exchanges.
+
+- Wandering Traders: Now serve as a reliable source for exchanging Map Fragments.
+
+- Market Integration: Dimensional loot crates in the Market quest chapter now have a chance to contain Map Fragments.
+
+- **Map Fragments**: Found as rare loot in the world or purchased from traders. Can be exchanged into *unknown map scroll*.
+
+- **Unknown Map Scrolls**: Obtained by exchanging fragments with Librarians, Cartographers, or Goblin Traders. Can be exchanged into specific *Pathfinders* or *Cartographers* quill in Pathfinder quest chapter
+
+- **Quills**: Unknown Map Scrolls are exchanged in the Pathfinder Quest Chapter for the specific Quill of your choice.
 # Coin Vault
 # Roguelite Ring
 ## **The Loop**
