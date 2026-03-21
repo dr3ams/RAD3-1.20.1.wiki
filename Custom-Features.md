@@ -34,7 +34,8 @@ All kills and chest opens feed a single shared score pool. At the end of a run, 
 ---
 
 ## XP & Rank
-<img width="386" height="225" alt="image" src="https://github.com/user-attachments/assets/926fdf38-068a-4295-a613-59596c66d840" />
+<img width="383" height="79" alt="image" src="https://github.com/user-attachments/assets/8ba3e08b-46ac-4ae8-8b2f-5550014a8777" />
+
 
 XP is earned from kills (`10 XP`) and chests (`25 XP`). Each rank requires progressively more XP:
 
@@ -68,6 +69,7 @@ Tokens are stored in a virtual vault in `persistentData`, not in your inventory.
 ---
 
 ## Commands
+<img width="381" height="238" alt="image" src="https://github.com/user-attachments/assets/9eea1d27-657e-42c5-992f-02f3481d109f" />
 
 | Command | Description |
 |---|---|
