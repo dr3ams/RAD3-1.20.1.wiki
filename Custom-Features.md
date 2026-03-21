@@ -167,7 +167,8 @@ All balance values are centralized in `RAID_CONFIG` at the top of `raid.js`. No 
 | `roomEventDuration` | 1200 | Room event duration in ticks |
 | `cursedChestChance` | 0.10 | Chance any chest is cursed |
 | `cursedDebuffDuration` | 2400 | Cursed debuff duration in ticks (2 min) |
-# Spawner Extraction
+
+# 💀 Spawner Extraction
 <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/f0fe9bfd-ccd6-4cf6-ad9a-25bba29ab07d" />
 
 The **Echo Extractor** is a high-tier mystical utility designed to siphon residual temporal energy from resonant blocks (Spawners). It serves as the primary gateway to the **Sealed Tome** loot system, allowing players to exchange world-bound assets for themed rewards.
@@ -255,9 +256,9 @@ The **Recycling Journal** acts as your career tracker. Right-click with the jour
 * **Statistics:** Total items processed and total XP generated.
 * **Progression Bar:** Exactly how many items are remaining until your next rank-up.
 
-# Mailbox
+# ✉️ Mailbox
 # Interactive Items
-# Exploration Overhaul
+# 🌍 Exploration Overhaul
 A comprehensive overhaul to world navigation and exploration mechanics, centered around the new Pathfinder Quest Chapter. Players can now utilize specialized quills and map fragments to locate specific biomes and structures through a tiered exchange system.
 
 🏆 **World Exploration & Trading**
