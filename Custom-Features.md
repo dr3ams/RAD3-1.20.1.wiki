@@ -1,4 +1,6 @@
 # ⚔️ Dungeon Raid 
+<img width="1002" height="484" alt="image" src="https://github.com/user-attachments/assets/3da214d2-14c7-484e-8216-444ac059cf15" />
+
 The Dungeon Raid System is a KubeJS-driven roguelite layer built on top of the LRS Dynamic Dungeon mod. It tracks player performance inside the dungeon dimension, rewards kills and chest looting with Raid Tokens, and maintains a persistent XP/Rank progression system across all runs. Every run is unique thanks to room events, rival raiders, cursed chests, and chest guardians.
 
 ---
