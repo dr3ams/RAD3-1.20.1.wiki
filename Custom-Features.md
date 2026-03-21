@@ -1,5 +1,6 @@
 # ⚔️ Dungeon Raid 
-<img width="1002" height="484" alt="image" src="https://github.com/user-attachments/assets/3da214d2-14c7-484e-8216-444ac059cf15" />
+<img width="1005" height="429" alt="image" src="https://github.com/user-attachments/assets/4140414c-436c-42bf-ab35-171243316653" />
+
 
 The Dungeon Raid System is a KubeJS-driven roguelite layer built on top of the LRS Dynamic Dungeon mod. It tracks player performance inside the dungeon dimension, rewards kills and chest looting with Raid Tokens, and maintains a persistent XP/Rank progression system across all runs. Every run is unique thanks to room events, rival raiders, cursed chests, and chest guardians.
 
@@ -16,6 +17,7 @@ The Dungeon Raid System is a KubeJS-driven roguelite layer built on top of the L
 ---
 
 ## Scoring & Tokens
+<img width="606" height="222" alt="image" src="https://github.com/user-attachments/assets/61307216-6d1a-4658-92cb-1e9c34f17619" />
 
 All kills and chest opens feed a single shared score pool. At the end of a run, score is divided by `scorePerToken` to calculate raw tokens, then multiplied by your rank bonus.
 
@@ -32,6 +34,7 @@ All kills and chest opens feed a single shared score pool. At the end of a run, 
 ---
 
 ## XP & Rank
+<img width="386" height="225" alt="image" src="https://github.com/user-attachments/assets/926fdf38-068a-4295-a613-59596c66d840" />
 
 XP is earned from kills (`10 XP`) and chests (`25 XP`). Each rank requires progressively more XP:
 
@@ -74,6 +77,7 @@ Tokens are stored in a virtual vault in `persistentData`, not in your inventory.
 ---
 
 ## Room Events
+<img width="611" height="72" alt="image" src="https://github.com/user-attachments/assets/4e9f50f9-2b3c-40e4-8abd-0dd8694fcf64" />
 
 Once per run, between 1 and 3 minutes after entry, a random room event fires. It lasts 1 minute and is announced in chat and the action bar. Only one event can be active at a time. All effects are cleared on exit.
 
@@ -93,6 +97,7 @@ Once per run, between 1 and 3 minutes after entry, a random room event fires. It
 ---
 
 ## Chests
+<img width="1001" height="474" alt="image" src="https://github.com/user-attachments/assets/60d14689-af9f-4dec-be76-a4a7dfb8f4a1" />
 
 - Every chest has a **10% chance** of being cursed. Opening a cursed chest applies a random debuff for **2 minutes**. The chest is still lootable normally.
 - Every chest open has a **20% chance** to spawn a named **👁 Chest Guardian** directly on top of the chest. Guardians are randomly drawn from a pool of vanilla mobs (Zombie, Skeleton, Husk, Stray, Vindicator, Pillager).
