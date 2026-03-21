@@ -173,7 +173,7 @@ All balance values are centralized in `RAID_CONFIG` at the top of `raid.js`. No 
 
 The **Echo Extractor** is a high-tier mystical utility designed to siphon residual temporal energy from resonant blocks (Spawners). It serves as the primary gateway to the **Sealed Tome** loot system, allowing players to exchange world-bound assets for themed rewards.
 
-📜 **Expertise & Progression**
+## **Expertise & Progression**
 The device tracks the user's proficiency through Extraction Expertise, which directly influences the success and quality of the ritual.
 
 - Expertise Level: Increases by +1.0 for every successful extraction.
@@ -185,15 +185,15 @@ The device tracks the user's proficiency through Extraction Expertise, which dir
 - Backfire Consequence: Failure can summon Temporal Remnants (Vexes) or cause blindness and physical recoil.
 
 - Critical Failure: A permanent 5% instability chance exists regardless of level, which may result in the target block being destroyed and replaced with Obsidian or Basalt.
-
-📚 **Themed Discoveries**
+---
+**Themed Discoveries**
 Successful extractions yield **Sealed Tomes**. There are over 30 unique themes (e.g., Eldritch, Volcanic, Celestial, Void) that can be discovered.
 
 - Discovery Tracking: Unlocked themes are permanently recorded in the Chronicle of Echoes.
 
 - Loot Scaling: Higher tiers increase the quantity and rarity of items found within the tomes, including a 1% "Jackpot" chance at Tier 50+
-
-💎 **Loot Quality Scaling**
+---
+**Loot Quality Scaling**
 Higher Expertise tiers modify the Sealed Tome opening logic:
 
 - Tier 1+: Unlocks Uncommon loot rolls within themed pools.
@@ -203,15 +203,15 @@ Higher Expertise tiers modify the Sealed Tome opening logic:
 - Tier 50+: Grants a 1% Jackpot chance for a Nether Star (Chronal Singularity).
 
 - Quantity Bonus: Item counts scale based on bonusTier / 25, increasing bulk rewards as you approach Grandmaster status.
-
-⚠️ P**ermanent Instability**
+---
+**Permanent Instability**
 - Regardless of Expertise level, a Fixed 5% Failure Chance remains.
 
 - 30% of this failure is Critical, resulting in the total destruction of the resonant block (e.g., a Spawner becomes Obsidian).
 
 - This ensures that extraction remains a calculated risk even for experts.
 
-# Item Recycling
+# ♻️ Item Recycling
 <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/52a9a1dd-4517-4a47-a9a5-cc1c2abc58b2" />
 
 The Matter Recycler is a high-tier utility device designed to deconstruct bulk materials into raw experience and rare residue. Unlike standard machines, the Recycler uses a Granular Simulation engine—calculating the success and failure of every single item in a stack individually.
@@ -230,8 +230,8 @@ The Matter Recycler is a high-tier utility device designed to deconstruct bulk m
 - A single jam in a stack triggers a 10-second safety lockout.
 
 - Recycling _some_ "Valuable" materials provides a chance to trigger a Jackpot.
-
-## 📈 Mastery Ranks & Progression
+---
+## Mastery Ranks & Progression
 
 By using the **Recycling Journal**, you can track your progress. As you process more items, your efficiency improves and your potential for high-tier rewards increases.
 
@@ -257,7 +257,7 @@ The **Recycling Journal** acts as your career tracker. Right-click with the jour
 * **Progression Bar:** Exactly how many items are remaining until your next rank-up.
 
 # ✉️ Mailbox
-# Interactive Items
+# 💡 Interactive Items
 # 🌍 Exploration Overhaul
 A comprehensive overhaul to world navigation and exploration mechanics, centered around the new Pathfinder Quest Chapter. Players can now utilize specialized quills and map fragments to locate specific biomes and structures through a tiered exchange system.
 
@@ -288,7 +288,7 @@ The integration of map-based progression has been expanded across various NPCs a
 # Coin Vault
 <img width="1165" height="733" alt="image" src="https://github.com/user-attachments/assets/e9f90425-89cd-4672-a7c8-acbf4915b8cc" />
 
-# Roguelite Ring
+# 💍 Roguelite Ring
 _(the Ring item is not finished yet)_
 ## **The Loop**
 - If a player dies with **Roguelite Ring** in a Curio slot, the ring is consumed (all equipped copies are destroyed).
@@ -299,7 +299,7 @@ _(the Ring item is not finished yet)_
 
 - Based on the player's current **Rank**, they receive one of several randomized Starter Kits (Gear/Food/Backpacks).
 
-📈 Progression & Ranks
+## Progression & Ranks
 - Points are calculated from unlocked Gamestages. Milestones include Dimensions, Boss Kills, and powerful items acquisition.
 
 - The Ring display all the info in tooltip: Rank & Points, Rebirth Count, Last Death Coordinates, Unlocked Milestone List
