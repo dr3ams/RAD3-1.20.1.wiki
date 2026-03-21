@@ -55,6 +55,7 @@ Dying inside the dungeon costs `5%` of your **within-rank XP progress** — the 
 ---
 
 ## Raid Vault
+<img width="621" height="107" alt="image" src="https://github.com/user-attachments/assets/7945c30e-c403-4867-a3bd-7364e83bc78f" />
 
 Tokens are stored in a virtual vault in `persistentData`, not in your inventory.
 
@@ -101,6 +102,8 @@ Once per run, between 1 and 3 minutes after entry, a random room event fires. It
 
 - Every chest has a **10% chance** of being cursed. Opening a cursed chest applies a random debuff for **2 minutes**. The chest is still lootable normally.
 - Every chest open has a **20% chance** to spawn a named **👁 Chest Guardian** directly on top of the chest. Guardians are randomly drawn from a pool of vanilla mobs (Zombie, Skeleton, Husk, Stray, Vindicator, Pillager).
+<img width="148" height="80" alt="image" src="https://github.com/user-attachments/assets/4ffa4d81-149c-4bc3-a426-596b8fdeb721" />
+
 - Four tiers of lootboxes can be found in chests, each requiring its matching key in the **off-hand** to open. Keys can be bought for Raid Tokens.
 
 ---
@@ -121,6 +124,9 @@ On entry, a **Pillager** with a random rival name may spawn near the player. Spa
 ## Special Items
 
 ### Consumables (dungeon-only)
+<img width="607" height="154" alt="image" src="https://github.com/user-attachments/assets/7ae003e0-695e-4308-bfb5-777b7d27c07d" />
+
+<img width="501" height="215" alt="image" src="https://github.com/user-attachments/assets/0187872f-8122-4f83-a137-a46fc0427384" />
 
 All items can be bought in the shop (FTBQuests). Some items can be found in dungeon chests.
 
