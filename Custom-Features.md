@@ -1,3 +1,172 @@
+# Dungeon Raid 
+The Dungeon Raid System is a KubeJS-driven roguelite layer built on top of the LRS Dynamic Dungeon mod. It tracks player performance inside the dungeon dimension, rewards kills and chest looting with Raid Tokens, and maintains a persistent XP/Rank progression system across all runs. Every run is unique thanks to room events, rival raiders, cursed chests, and chest guardians.
+
+---
+
+## How a Run Works
+
+1. Use a **Dungeon Pass** on the portal to enter the dungeon dimension
+2. Kill mobs and open chests — both contribute to a shared **score pool**
+3. Score converts to **Raid Tokens** on exit, deposited automatically into your **Raid Vault**
+4. XP is earned from kills and chests, advancing your **Rank**
+5. Higher rank = harder mobs, better token multiplier, and higher rival raider spawn chance
+
+---
+
+## Scoring & Tokens
+
+All kills and chest opens feed a single shared score pool. At the end of a run, score is divided by `scorePerToken` to calculate raw tokens, then multiplied by your rank bonus.
+
+| Action | Score |
+|---|---|
+| Normal kill | 1 pt |
+| Miniboss kill | 2 pts |
+| Boss kill | 10 pts |
+| Chest opened | 4 pts |
+
+- Token cap: 32 per run regardless of rank multiplier
+- Tokens go directly into your **Raid Vault** — not your inventory
+
+---
+
+## XP & Rank
+
+XP is earned from kills (`10 XP`) and chests (`25 XP`). Each rank requires progressively more XP:
+
+So Rank 1 costs 1500 XP, Rank 2 costs another 3000 XP, Rank 3 costs another 4500 XP, and so on.
+
+**Rank effects:**
+- **Token bonus:** `+10%` per rank (Rank 3 = ×1.3, Rank 5 = ×1.5)
+- **Mob HP scaling:** `+5%` per rank
+- **Mob damage scaling:** `+2%` per rank
+
+---
+
+## Death
+
+Dying inside the dungeon costs `5%` of your **within-rank XP progress** — the XP you've earned since entering your current rank. You can never lose a rank from dying; your XP is floored at the start of your current rank.
+
+
+---
+
+## Raid Vault
+
+Tokens are stored in a virtual vault in `persistentData`, not in your inventory.
+
+| Command | Description |
+|---|---|
+| `/raidvault` | Show current token balance |
+| `/raidvault withdraw <amount>` | Move tokens to inventory as physical items |
+| `/raidvault deposit` | Deposit held Raid Token items back into vault |
+
+---
+
+## Commands
+
+| Command | Description |
+|---|---|
+| `/raidstats` | Your rank, XP, progress bar, and lifetime stats |
+| `/raidvault` | Token vault balance and management |
+| `/raidhelp` | Quick overview of the system |
+
+---
+
+## Room Events
+
+Once per run, between 1 and 3 minutes after entry, a random room event fires. It lasts 1 minute and is announced in chat and the action bar. Only one event can be active at a time. All effects are cleared on exit.
+
+| Event | Effect |
+|---|---|
+| ☠ Blood Surge | Nearby mobs gain Strength II |
+| ❄ Frozen Dungeon | Player gets Slowness III |
+| ⚡ Score Frenzy | Normal kill score is doubled |
+| 🔥 Inferno | Player gets Fire Resistance; mobs get Speed II |
+| 👁 Cursed Sight | Player gets Blindness |
+| 💚 Dungeon's Gift | Player gets Regeneration II |
+| ⚡ Haste Surge | Player gets Haste II + Speed II |
+| 💀 Darkness Falls | Player gets Darkness |
+| ❄ Brittle Mobs | Nearby mobs get Weakness II |
+| ★ Elite Surge | All new mob spawns get +50% HP |
+
+---
+
+## Chests
+
+- Every chest has a **10% chance** of being cursed. Opening a cursed chest applies a random debuff for **2 minutes**. The chest is still lootable normally.
+- Every chest open has a **20% chance** to spawn a named **👁 Chest Guardian** directly on top of the chest. Guardians are randomly drawn from a pool of vanilla mobs (Zombie, Skeleton, Husk, Stray, Vindicator, Pillager).
+- Four tiers of lootboxes can be found in chests, each requiring its matching key in the **off-hand** to open. Keys can be bought for Raid Tokens.
+
+---
+
+## Rival Raiders
+
+On entry, a **Pillager** with a random rival name may spawn near the player. Spawn chance scales with rank:
+
+| Rank | Spawn Chance |
+|---|---|
+| 0 | 5% |
+| 3 | 20% |
+| 5 | 30% |
+| 9 | 50% (cap) |
+
+---
+
+## Special Items
+
+### Consumables (dungeon-only)
+
+All items can be bought in the shop (FTBQuests). Some items can be found in dungeon chests.
+
+| Item | Effect |
+|---|---|
+| `Dungeon Recall` | Teleports you back to your dungeon entry coordinates |
+| `Ice Shard` | Freezes all monsters within 8 blocks (Slowness 255 + Glowing) for 4 seconds |
+| `Void Hourglass` | Doubles normal kill score for 45 seconds |
+| `Boss Smasher` | Right-click a Boss to instantly kill it (single use) |
+| `mini-Boss Smasher` | Right-click a Miniboss to instantly kill it (3 charges) |
+| `Guard Summon Scroll` | Summons a Guard Villager that fights for you for 1 minute |
+| `Four tiers of lootboxes and keys` | Contain random items, including dungeon-only consumables |
+
+
+## Configuration
+
+All balance values are centralized in `RAID_CONFIG` at the top of `raid.js`. No logic changes are needed to rebalance the system — edit the values and reload scripts.
+
+| Key | Default | Description |
+|---|---|---|
+| `xpPerKill` | 10 | XP per mob kill |
+| `xpPerChest` | 25 | XP per chest opened |
+| `xpRequiredPerRank` | 1500 | Base XP cost per rank tier |
+| `xpDeathPenalty` | 0.05 | Fraction of within-rank XP lost on death |
+| `killScoreWeight` | 1 | Score per normal kill |
+| `minibossScoreWeight` | 2 | Score per miniboss kill |
+| `bossScoreWeight` | 10 | Score per boss kill |
+| `chestScoreWeight` | 4 | Score per chest opened |
+| `scorePerToken` | 10 | Score required for 1 token |
+| `maxTokensPerRun` | 32 | Hard cap on tokens per run |
+| `rankTokenBonus` | 0.1 | Token multiplier bonus per rank |
+| `hpScalePerRank` | 0.05 | Mob HP multiplier per rank |
+| `dmgScalePerRank` | 0.02 | Mob damage multiplier per rank |
+| `killStreakInterval` | 10 | Kills between streak notifications |
+| `slownessChance` | 0.15 | Chance for mob hit to apply Slowness |
+| `slownessDuration` | 40 | Slowness duration in ticks |
+| `freezeRadius` | 8 | Frost Scroll effect radius |
+| `freezeDuration` | 80 | Frost Scroll effect duration in ticks |
+| `scalingSearchRadius` | 128 | Mob spawn scaling search radius |
+| `guardDurationTicks` | 1200 | Guard lifespan in ticks (1 min) |
+| `guardFollowInterval` | 20 | Guard leash check interval in ticks |
+| `guardLeashDistance` | 14 | Max distance before guard teleports |
+| `guardAggroRange` | 24 | Range guard targets attackers |
+| `killMultiplierDuration` | 900 | Kill Multiplier item duration in ticks |
+| `killMultiplierAmount` | 2 | Kill score multiplier |
+| `chestGuardianChance` | 0.20 | Chance to spawn a chest guardian |
+| `rivalBaseChance` | 0.05 | Rival raider base spawn chance |
+| `rivalChancePerRank` | 0.05 | Rival raider chance increase per rank |
+| `roomEventMinDelay` | 1200 | Minimum delay before room event fires |
+| `roomEventMaxDelay` | 3600 | Maximum delay before room event fires |
+| `roomEventDuration` | 1200 | Room event duration in ticks |
+| `cursedChestChance` | 0.10 | Chance any chest is cursed |
+| `cursedDebuffDuration` | 2400 | Cursed debuff duration in ticks (2 min) |
 # Spawner Extraction
 <img width="500" height="250" alt="image" src="https://github.com/user-attachments/assets/f0fe9bfd-ccd6-4cf6-ad9a-25bba29ab07d" />
 
