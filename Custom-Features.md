@@ -300,8 +300,8 @@ The integration of map-based progression has been expanded across various NPCs a
 - **Unknown Map Scrolls**: Obtained by exchanging fragments with Librarians, Cartographers, or Goblin Traders. Can be exchanged into specific *Pathfinders* or *Cartographers* quill in Pathfinder quest chapter
 
 - **Quills**: Unknown Map Scrolls are exchanged in the Pathfinder Quest Chapter for the specific Quill of your choice.
-# Coin Vault
-<img width="1165" height="733" alt="image" src="https://github.com/user-attachments/assets/e9f90425-89cd-4672-a7c8-acbf4915b8cc" />
+# 💰 Coin Vault
+<img width="550" height="250" alt="image" src="https://github.com/user-attachments/assets/e9f90425-89cd-4672-a7c8-acbf4915b8cc" />
 
 # 💍 Roguelite Ring
 _(the Ring item is not finished yet)_
@@ -320,7 +320,7 @@ _(the Ring item is not finished yet)_
 - The Ring display all the info in tooltip: Rank & Points, Rebirth Count, Last Death Coordinates, Unlocked Milestone List
 
 > **Note:** You can also use `/rank` in-game to see your current point total and progress bar toward the next tier.
-## 🏆 Ranks
+## Ranks
 Your Rank determines the quality of the randomized kit you receive upon shattering a **Ring of Rebirth**.
 
 | Rank | Required Points |
