@@ -226,6 +226,7 @@ Triggered when saturation reaches a high threshold. Requires one of the better d
 ---
 
 ## On-Eat Bonuses
+<img width="602" height="380" alt="image" src="https://github.com/user-attachments/assets/02fb7a8d-0f59-4a27-8133-915cb0d35d0f" />
 
 Every food registered in the system grants additional bonuses when eaten, beyond what the tier system provides passively.
 
