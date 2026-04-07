@@ -277,7 +277,7 @@ The **Recycling Journal** acts as your career tracker. Right-click with the jour
 A comprehensive overhaul to world navigation and exploration mechanics, centered around the new Pathfinder Quest Chapter. Players can now utilize specialized quills and map fragments to locate specific biomes and structures through a tiered exchange system.
 
 🏆 **World Exploration & Trading**
-<img width="600" height="200" alt="image" src="https://github.com/user-attachments/assets/538b3208-bbf9-44bf-948b-9192d75a1864" />
+<img width="650" height="350" alt="image" src="https://github.com/user-attachments/assets/538b3208-bbf9-44bf-948b-9192d75a1864" />
 
 The reward system now features specialized items designed to reduce the RNG of blind exploration. These are accessible via the Pathfinder quest chapter through the exchange of Unknown Map Scrolls.
 
