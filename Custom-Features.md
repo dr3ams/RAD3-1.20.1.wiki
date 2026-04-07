@@ -277,11 +277,12 @@ The **Recycling Journal** acts as your career tracker. Right-click with the jour
 A comprehensive overhaul to world navigation and exploration mechanics, centered around the new Pathfinder Quest Chapter. Players can now utilize specialized quills and map fragments to locate specific biomes and structures through a tiered exchange system.
 
 🏆 **World Exploration & Trading**
-<img width="650" height="350" alt="image" src="https://github.com/user-attachments/assets/538b3208-bbf9-44bf-948b-9192d75a1864" />
+
+<img width="700" height="500" alt="image" src="https://github.com/user-attachments/assets/538b3208-bbf9-44bf-948b-9192d75a1864" />
 
 The reward system now features specialized items designed to reduce the RNG of blind exploration. These are accessible via the Pathfinder quest chapter through the exchange of Unknown Map Scrolls.
 
-<img width="1959" height="800" alt="image" src="https://github.com/user-attachments/assets/a65abd73-ae82-4c6a-8e53-9165d077f574" />
+<img width="1959" height="750" alt="image" src="https://github.com/user-attachments/assets/a65abd73-ae82-4c6a-8e53-9165d077f574" />
 
 The integration of map-based progression has been expanded across various NPCs and world generation:
 
@@ -301,7 +302,7 @@ The integration of map-based progression has been expanded across various NPCs a
 
 - **Quills**: Unknown Map Scrolls are exchanged in the Pathfinder Quest Chapter for the specific Quill of your choice.
 # 💰 Coin Vault
-<img width="550" height="250" alt="image" src="https://github.com/user-attachments/assets/e9f90425-89cd-4672-a7c8-acbf4915b8cc" />
+<img width="550" height="350" alt="image" src="https://github.com/user-attachments/assets/e9f90425-89cd-4672-a7c8-acbf4915b8cc" />
 
 # 💍 Roguelite Ring
 _(the Ring item is not finished yet)_
