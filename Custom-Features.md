@@ -48,6 +48,33 @@ So Rank 1 costs 1500 XP, Rank 2 costs another 3000 XP, Rank 3 costs another 4500
 
 ---
 
+## Dungeon Merchant
+
+The dungeon merchant can be found in treasure rooms. Trades dungeon materials for useful supplies, keys, food, healing items, treasure fragments and other rewards. The Merchant will leave after some time, so you'll need to find more treasure rooms to keep trading.
+
+<img width="1024" height="640" alt="image" src="https://github.com/user-attachments/assets/12001d9a-7575-406f-b92b-3c30e66bc76b" />
+
+---
+
+## Useful items to bring in the dungeon
+
+- Spare armor sets and a shield in case your gear breaks during the run.
+- A filled estus flask
+- A Quiver with plenty of arrows
+- A Backpack, or multiple. A crafting upgrade, smithing, and/or anvil upgrade can help fix up your gear during the run.
+- A naga fang dagger, useful If you run into ferrous wroughtnaut.
+- Bombs, especially the blue bomb.
+- Milk Bucket, Milk Bottles, and/or hot cocoa can be helpful to get rid of certain nasty debuffs applied by the dungeon.
+
+Some items have unique uses inside the dungeon. Be sure to bring these on your next trip!
+
+- Monster Drops, like rotten flesh, bones, and fabric to trade with the Dungeon Merchant
+- Spare dungeon passes. These can be traded at the Dungeon Merchant for more rusty keys.
+- Rusty Keys can be used to force open red skull doors if you get stuck.
+- Liquid Acid. You can't mine blocks in the dungeon, but iron bars can still be destroyed using this item. This can grant access to secret treasures you otherwise couldn't get!
+
+---
+
 ## Death
 
 Dying inside the dungeon costs `5%` of your **within-rank XP progress** — the XP you've earned since entering your current rank. You can never lose a rank from dying; your XP is floored at the start of your current rank.
@@ -94,8 +121,10 @@ Once per run, between 1 and 3 minutes after entry, a random room event fires. It
 | 💚 Dungeon's Gift | Player gets Regeneration II |
 | ⚡ Haste Surge | Player gets Haste II + Speed II |
 | 💀 Darkness Falls | Player gets Darkness |
-| ❄ Brittle Mobs | Nearby mobs get Weakness II |
+| ❄ Brittle Mobs | Nearby mobs get Weakness II + Take extra damage |
 | ★ Elite Surge | All new mob spawns get +50% HP |
+| ☀ Desert Curse | Controls are reversed |
+| ⚗ Explosive Enemies | All current mobs explode after 4 seconds |
 
 ---
 
@@ -135,7 +164,7 @@ All items can be bought in the shop (FTBQuests). Some items can be found in dung
 | Item | Effect |
 |---|---|
 | `Dungeon Recall` | Teleports you back to your dungeon entry coordinates |
-| `Ice Shard` | Freezes all monsters within 8 blocks (Slowness 255 + Glowing) for 4 seconds |
+| `Ice Shard` | Freezes all monsters and prevents monster healing within 8 blocks (Frozen + Grievous Wounds + Glowing) for 12 seconds |
 | `Void Hourglass` | Doubles normal kill score for 45 seconds |
 | `Boss Smasher` | Right-click a Boss to instantly kill it (single use) |
 | `mini-Boss Smasher` | Right-click a Miniboss to instantly kill it (3 charges) |
@@ -165,8 +194,8 @@ All balance values are centralized in `RAID_CONFIG` at the top of `raid.js`. No 
 | `killStreakInterval` | 10 | Kills between streak notifications |
 | `slownessChance` | 0.15 | Chance for mob hit to apply Slowness |
 | `slownessDuration` | 40 | Slowness duration in ticks |
-| `freezeRadius` | 8 | Frost Scroll effect radius |
-| `freezeDuration` | 80 | Frost Scroll effect duration in ticks |
+| `freezeRadius` | 8 | Ice Shard effect radius |
+| `freezeDuration` | 240 | Ice Shard effect duration in ticks |
 | `scalingSearchRadius` | 128 | Mob spawn scaling search radius |
 | `guardDurationTicks` | 1200 | Guard lifespan in ticks (1 min) |
 | `guardFollowInterval` | 20 | Guard leash check interval in ticks |
