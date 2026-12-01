@@ -21,9 +21,13 @@ The aim is to cultivate a gameplay experience that is not just about reaching 
 
 - Not installed yet? See **[How to install](How-to-install)**.
 - New here? Read **[Tips & Tricks](Tips-&-Tricks)** and **[Questing System](Questing-system)**.
+- Curious what happened to this world? Read **[the story](The-Story-of-RAD)**.
 - Want to know what makes RAD3 different? See **[Custom Features](Custom-Features)**.
 
 ## All pages
+
+**Story**
+[📖 What happened to the world](The-Story-of-RAD)
 
 **Getting started**
 [How to install](How-to-install) · [Questing System](Questing-system) · [Tips & Tricks](Tips-&-Tricks)

@@ -1,5 +1,8 @@
 **[Home](Home)**
 
+**Story**
+- [📖 What happened to the world](The-Story-of-RAD)
+
 **Getting started**
 - [How to install](How-to-install)
 - [Questing System](Questing-system)
