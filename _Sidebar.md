@@ -21,8 +21,16 @@
 
 **Player and gear**
 - [Player](Player)
+- [Health](Health)
 - [Experience](Experience)
 - [Equipment](Equipment)
+
+**World and extras**
+- [World and Structures](World)
+- [The End](The-End)
+- [Collections](Collections)
+- [Challenge Mode](Challenge-Mode)
+- [Quality of Life](Quality-of-Life)
 
 **Mobs**
 - [Enhanced AI](Enhanced-AI)

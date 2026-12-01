@@ -13,5 +13,5 @@ Systems made specifically for RAD3. Each one has its own page.
 | [⭐ Crafting Masteries](Crafting-Masteries) | Enchanting, Alchemy and Scavenging specializations |
 | [🌍 Exploration Overhaul](Exploration-Overhaul) | Map fragments, scrolls and quills for finding places |
 | [💰 Coin Vault](Coin-Vault) | Screenshot only so far |
-| [💍 Roguelite Ring](Roguelite-Ring) | Restart with a starter kit after death |
-| [📍 Milestones](Milestones) | Gamestages that give Roguelite Ring points |
+| [💍 Roguelite Ring](Roguelite-Ring) | Not implemented yet: planned restart with a starter kit after death |
+| [📍 Milestones](Milestones) | Gamestages that give points and track your progress |

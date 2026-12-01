@@ -36,4 +36,21 @@ A Gem is a crystal of condensed strength. When socketed into an affix item, a Ge
 ![image](https://github.com/user-attachments/assets/a770a2cd-a67b-4d37-893a-5039aefcb71a)
 
 Modifiers adds randomly-assigned modifiers to tools, armor, and curios , that add small buffs to the player. These modifiers are assigned when the item is first equipped or held.
-# relics trinkets curios
+# Relics, trinkets and curios
+
+There are hundreds of curios, each with its own ability or property and its own inventory slot. You can craft them, loot them from chests, earn them from quests or buy them in the **Market**.
+
+Open the curio slots with the button near your character model in the inventory, or press **G** by default.
+
+# Gear upgrades
+
+Gear upgrades add extra attributes to your gear.
+
+- Hold **Alt** on an item to see the upgrades it can take, or **Shift** to see the ones it has.
+- Each upgrade lists its name, applicable tiers, proficiency cost, XP cost and item cost.
+- To apply one, combine the item with the upgrade's item cost in an anvil.
+- An item starts with no upgrades, and each one raises its tier by 1. Some upgrades need a certain tier: "[4]" means three upgrades must already be applied.
+- After three upgrades you can pick **Stable** (a stronger, simple bonus) or **Unstable** (stronger still, with a big drawback).
+- **Proficiency** builds up as you use the item (attacking, mining, taking damage and so on). The proficiency cost shows in yellow when you can afford it.
+- To remove all upgrades, combine the item with **Crying Obsidian** in an anvil.
+- **Limit Break:** combine two of the same item, both with all upgrade slots filled and Proficiency 100, to add one extra slot.

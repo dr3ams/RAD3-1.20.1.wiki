@@ -1,6 +1,6 @@
 # 💍 Roguelite Ring
 
-_(the Ring item is not finished yet)_
+> **Not implemented yet.** The Roguelite Ring mechanic is not in the game; only [Milestones](Milestones) are. Everything below describes the planned design.
 ## **The Loop**
 - If a player dies with **Roguelite Ring** in a Curio slot, the ring is consumed (all equipped copies are destroyed).
 
@@ -17,7 +17,7 @@ _(the Ring item is not finished yet)_
 
 > **Note:** You can also use `/rank` in-game to see your current point total and progress bar toward the next tier.
 ## Ranks
-Your Rank determines the quality of the randomized kit you receive upon shattering a **Ring of Rebirth**.
+Your Rank determines the quality of the randomized kit you receive upon shattering a **Roguelite Ring**.
 
 | Rank | Required Points |
 | :--- | :--- |

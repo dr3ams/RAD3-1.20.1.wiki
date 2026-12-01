@@ -1,4 +1,4 @@
-Welcome to the RAD2-1.20.1 wiki!
+Welcome to the RAD3-1.20.1 wiki!
 # The Vision
 The idea is to provide complex and balanced RPG experience with 
 - extensive character progression and gearing, 
@@ -32,7 +32,10 @@ The aim is to cultivate a gameplay experience that is not just about reaching 
 [Overview](Custom-Features) · [⚔️ Dungeon Raid](Dungeon-Raid) · [🍖 Hunger System Overhaul](Hunger-System-Overhaul) · [💀 Spawner Extraction](Spawner-Extraction) · [♻️ Item Recycling](Item-Recycling) · [✉️ Mailbox](Mailbox) · [💡 Interactive Items](Interactive-Items) · [⭐ Crafting Masteries](Crafting-Masteries) · [🌍 Exploration Overhaul](Exploration-Overhaul) · [💰 Coin Vault](Coin-Vault) · [💍 Roguelite Ring](Roguelite-Ring) · [📍 Milestones](Milestones)
 
 **Player and gear**
-[Player](Player) · [Experience](Experience) · [Equipment](Equipment)
+[Player](Player) · [Health](Health) · [Experience](Experience) · [Equipment](Equipment)
+
+**World and extras**
+[World and Structures](World) · [The End](The-End) · [Collections](Collections) · [Challenge Mode](Challenge-Mode) · [Quality of Life](Quality-of-Life)
 
 **Mobs**
 [Enhanced AI](Enhanced-AI) · [L2 Hostility](L2-Hostility)

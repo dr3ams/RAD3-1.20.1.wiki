@@ -10,8 +10,8 @@ Masteries are a progression system that lets players specialize in one of three 
 
 To enter a mastery branch, you first need to obtain and consume the corresponding **unlock item** (a one-time quest task):
 
-| Mastery | Unlock Item | Tool | Currency |
-|---|---|---|---|
+| Mastery | Tool | Currency |
+|---|---|---|
 | 🟢 Enchanting | Portable Experience Dissolver | Experience Dust |
 | 🟣 Alchemy | Portable Transmutation Device | Alchemical Dust |
 | 🔵 Scavenging | Portable Mini Salvager | Scraps |

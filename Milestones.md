@@ -1,6 +1,6 @@
 # 📍 Milestones
 
-Milestones are "Stages" bound to the player. Once unlocked, they contribute to your total point pool (in Roguelite Ring) permanently.
+Milestones are "Stages" bound to the player. Once unlocked, they contribute to your total point pool permanently.
 
 ### 🌍 Dimension Discovery
 | Name | Stage ID | Points |
@@ -55,4 +55,20 @@ Milestones are "Stages" bound to the player. Once unlocked, they contribute to y
 
 > **Note:** Use `/rank` in-game to see your current point total and progress bar toward the next tier.
 
-Points are used by the [Roguelite Ring](Roguelite-Ring).
+Points are planned to be used by the [Roguelite Ring](Roguelite-Ring), which is not implemented yet.
+
+---
+
+## World progression
+
+Over 30 milestones are tracked automatically as you reach dimensions, kill bosses and get certain items. Besides giving points, they change the world:
+
+- **Better loot:** some ranks permanently add artifacts and rare materials to chest loot.
+- **Stronger mobs:** as your game stage rises, nearby mobs get better attributes and equipment.
+
+| Unlock | Examples of new loot |
+|---|---|
+| Killing the Wither | Apotheosis materials and gem dust, Amnesia Scroll, Sigil of Rebirth, enchanted golden apple |
+| Reaching the Undergarden | Great experience scroll, Sigil of Enhancement, boss summoner, epic materials, accessory box |
+
+> Chunks generated earlier keep their old loot. Explore new land to find the new treasure.
