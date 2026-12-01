@@ -1,7 +1,6 @@
 **[Home](Home)**
 
-**Story**
-- [📖 What happened to the world](The-Story-of-RAD)
+
 
 **Getting started**
 - [How to install](How-to-install)
@@ -38,3 +37,6 @@
 **Mobs**
 - [Enhanced AI](Enhanced-AI)
 - [L2 Hostility](L2-Hostility)
+
+**Story**
+- [📖 What happened to the world](The-Story-of-RAD)
