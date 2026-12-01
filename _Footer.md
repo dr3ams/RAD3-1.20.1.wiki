@@ -1,3 +1,7 @@
+RAD3 · Forge 1.20.1 · [Home](Home) · [Custom Features](Custom-Features) · [Tips & Tricks](Tips-&-Tricks)
+
+---
+
 My partnership with BisectHosting has been instrumental in providing a stable and high-performing environment for my projects. I trust their services for their consistent reliability and excellent infrastructure. If you're looking to elevate your own server experience, I wholeheartedly recommend BisectHosting. Install and update my modpacks(and dozens of others!) in one click!
 
 [![logo](https://i.imgur.com/khrqLvp.png)](https://bisecthosting.com/xdreamz)

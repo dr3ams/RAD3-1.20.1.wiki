@@ -17,6 +17,25 @@ At some moments, some changes and tweaks were heavily inspired by the philosophy
 
 The aim is to cultivate a gameplay experience that is not just about reaching the end goal but about enjoying the journey itself. This design encourages players to appreciate the intricacies of the game, from resource management to the crafting of unique items.
 
+## Where to start
+
+- New here? Read **[Tips & Tricks](Tips-&-Tricks)** and **[Questing System](Questing-system)**.
+- Want to know what makes RAD3 different? See **[Custom Features](Custom-Features)**.
+
+## All pages
+
+**Getting started**
+[Questing System](Questing-system) · [Tips & Tricks](Tips-&-Tricks)
+
+**Custom features**
+[Overview](Custom-Features) · [⚔️ Dungeon Raid](Dungeon-Raid) · [🍖 Hunger System Overhaul](Hunger-System-Overhaul) · [💀 Spawner Extraction](Spawner-Extraction) · [♻️ Item Recycling](Item-Recycling) · [✉️ Mailbox](Mailbox) · [💡 Interactive Items](Interactive-Items) · [⭐ Crafting Masteries](Crafting-Masteries) · [🌍 Exploration Overhaul](Exploration-Overhaul) · [💰 Coin Vault](Coin-Vault) · [💍 Roguelite Ring](Roguelite-Ring) · [📍 Milestones](Milestones)
+
+**Player and gear**
+[Player](Player) · [Experience](Experience) · [Equipment](Equipment)
+
+**Mobs**
+[Enhanced AI](Enhanced-AI)
+
 # Changelog:
 - General pack progression outlines
 
@@ -140,4 +159,3 @@ And a lot of other undocumented additions, recipes changes, tweaks and QoL fixs 
 - RAD 2, RAD 3: Generally more stable and optimized for better performance.
 
 In summary, Roguelike Adventures and Dungeons 3 is a more advanced and feature-rich modpack compared to its predecessor, making it a great choice for players looking for a deeper and more varied Minecraft experience! 🎮
-
