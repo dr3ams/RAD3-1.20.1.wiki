@@ -19,13 +19,14 @@ The aim is to cultivate a gameplay experience that is not just about reaching 
 
 ## Where to start
 
+- Not installed yet? See **[How to install](How-to-install)**.
 - New here? Read **[Tips & Tricks](Tips-&-Tricks)** and **[Questing System](Questing-system)**.
 - Want to know what makes RAD3 different? See **[Custom Features](Custom-Features)**.
 
 ## All pages
 
 **Getting started**
-[Questing System](Questing-system) · [Tips & Tricks](Tips-&-Tricks)
+[How to install](How-to-install) · [Questing System](Questing-system) · [Tips & Tricks](Tips-&-Tricks)
 
 **Custom features**
 [Overview](Custom-Features) · [⚔️ Dungeon Raid](Dungeon-Raid) · [🍖 Hunger System Overhaul](Hunger-System-Overhaul) · [💀 Spawner Extraction](Spawner-Extraction) · [♻️ Item Recycling](Item-Recycling) · [✉️ Mailbox](Mailbox) · [💡 Interactive Items](Interactive-Items) · [⭐ Crafting Masteries](Crafting-Masteries) · [🌍 Exploration Overhaul](Exploration-Overhaul) · [💰 Coin Vault](Coin-Vault) · [💍 Roguelite Ring](Roguelite-Ring) · [📍 Milestones](Milestones)
@@ -34,7 +35,7 @@ The aim is to cultivate a gameplay experience that is not just about reaching 
 [Player](Player) · [Experience](Experience) · [Equipment](Equipment)
 
 **Mobs**
-[Enhanced AI](Enhanced-AI)
+[Enhanced AI](Enhanced-AI) · [L2 Hostility](L2-Hostility)
 
 # Changelog:
 - General pack progression outlines

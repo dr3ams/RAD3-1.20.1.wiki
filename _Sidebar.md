@@ -1,6 +1,7 @@
 **[Home](Home)**
 
 **Getting started**
+- [How to install](How-to-install)
 - [Questing System](Questing-system)
 - [Tips & Tricks](Tips-&-Tricks)
 
@@ -25,3 +26,4 @@
 
 **Mobs**
 - [Enhanced AI](Enhanced-AI)
+- [L2 Hostility](L2-Hostility)
