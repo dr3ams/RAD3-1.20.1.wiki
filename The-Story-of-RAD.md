@@ -2,8 +2,6 @@
 
 ## What changes every era
 
-These come straight from the modlists, so the lore follows what is actually in each pack.
-
 |  | RAD 1 | RAD 2 | RAD 3 |
 | --- | --- | --- | --- |
 | Healing | Full regeneration | Regen + health orbs, food matters | No natural regen |
