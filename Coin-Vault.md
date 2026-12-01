@@ -1,4 +1,6 @@
 # 💰 Coin Vault
+<img width="1261" height="700" alt="image" src="https://github.com/user-attachments/assets/f6ec2564-c356-4363-8bcf-3c68cbd05bbd" />
+
 
 A native, lag-free coin banking module built into **RAD Companion** for **Minecraft 1.20.1 (Forge)**. Keep your inventory clean and your currency safe across every dimension with a custom animated vault interface—no chest-GUI conflicts or item desyncs.
 
